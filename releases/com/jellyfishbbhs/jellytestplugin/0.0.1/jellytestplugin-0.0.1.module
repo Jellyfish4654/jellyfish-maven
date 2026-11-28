@@ -35,11 +35,11 @@
         {
           "name": "jellytestplugin-0.0.1.aar",
           "url": "jellytestplugin-0.0.1.aar",
-          "size": 1320836,
-          "sha512": "ddcb705fe6f8e502a50a3dbfb1d84038d2d6892346fa09a1b7b6bea992540f9eda50588b91a34c9f638f3b66b141b4293cd6998a887676a483f145115f49f312",
-          "sha256": "282a04e0dbbac35994848dedf163913ba68eb3461936456b9ddb2106d0e9ed69",
-          "sha1": "676a2adccfaf14faaf5f10b8aa4881e508601a37",
-          "md5": "ea536641e192606b135da8d94ed1644e"
+          "size": 1321073,
+          "sha512": "521193c715fc60c1bbaa10d889abaf713f7c60ec88e0bb55fe0e32c156360268db4b444fc4406d3866f0d8f217f10de49ddece9f0f128b910db246c5f32f3777",
+          "sha256": "dcf0cbd465070de3470ede86ead5500bb914766ab1116f1c3618a0a751c71ecf",
+          "sha1": "c605f01f6072aaae7a96b84ebe758f0b24938a55",
+          "md5": "8284b6f8e0662bac9d12c1a98d1f9c91"
         }
       ]
     },
@@ -86,11 +86,11 @@
         {
           "name": "jellytestplugin-0.0.1.aar",
           "url": "jellytestplugin-0.0.1.aar",
-          "size": 1320836,
-          "sha512": "ddcb705fe6f8e502a50a3dbfb1d84038d2d6892346fa09a1b7b6bea992540f9eda50588b91a34c9f638f3b66b141b4293cd6998a887676a483f145115f49f312",
-          "sha256": "282a04e0dbbac35994848dedf163913ba68eb3461936456b9ddb2106d0e9ed69",
-          "sha1": "676a2adccfaf14faaf5f10b8aa4881e508601a37",
-          "md5": "ea536641e192606b135da8d94ed1644e"
+          "size": 1321073,
+          "sha512": "521193c715fc60c1bbaa10d889abaf713f7c60ec88e0bb55fe0e32c156360268db4b444fc4406d3866f0d8f217f10de49ddece9f0f128b910db246c5f32f3777",
+          "sha256": "dcf0cbd465070de3470ede86ead5500bb914766ab1116f1c3618a0a751c71ecf",
+          "sha1": "c605f01f6072aaae7a96b84ebe758f0b24938a55",
+          "md5": "8284b6f8e0662bac9d12c1a98d1f9c91"
         }
       ]
     },
