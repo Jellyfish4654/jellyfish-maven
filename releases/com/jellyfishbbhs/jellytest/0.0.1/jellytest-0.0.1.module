@@ -26,11 +26,11 @@
         {
           "name": "jellytest-0.0.1.aar",
           "url": "jellytest-0.0.1.aar",
-          "size": 30019,
-          "sha512": "a38a5615fcd8eff7b12d2cd5a0d2034db605fdd94ad68d3669eb8c77f8efae802978dd93d3dc9edf07ce125bcda241a972b9ce0cc3e54e5ad5109573c8f41263",
-          "sha256": "87c531f504ce9bdfa514a166e94b499460a53f9de8f9206edfe7da7ebcaa296d",
-          "sha1": "cb6bec94bb08bee80c8505a35496b5854aac6bc7",
-          "md5": "53560d3b10ef987fb84f6b4c3e7c91cf"
+          "size": 30021,
+          "sha512": "3f84fbfaa8afc376404e2bb9f1f9f470de28bffb19cf7755bb934679755d8b1fc55535835660c7c33c013f96fac9700583597ac9cb0bdb900bbbc89c6acda8d2",
+          "sha256": "8a1f5da6e08bfbc7b0972fb28405994f940d9fee7e0f2cd308112866a5395eed",
+          "sha1": "c8d12e1df593ad1b4f14e0624c8235250ead1b42",
+          "md5": "c46966e25e09bfd7989e3f31a05d2a0a"
         }
       ]
     },
@@ -69,11 +69,11 @@
         {
           "name": "jellytest-0.0.1.aar",
           "url": "jellytest-0.0.1.aar",
-          "size": 30019,
-          "sha512": "a38a5615fcd8eff7b12d2cd5a0d2034db605fdd94ad68d3669eb8c77f8efae802978dd93d3dc9edf07ce125bcda241a972b9ce0cc3e54e5ad5109573c8f41263",
-          "sha256": "87c531f504ce9bdfa514a166e94b499460a53f9de8f9206edfe7da7ebcaa296d",
-          "sha1": "cb6bec94bb08bee80c8505a35496b5854aac6bc7",
-          "md5": "53560d3b10ef987fb84f6b4c3e7c91cf"
+          "size": 30021,
+          "sha512": "3f84fbfaa8afc376404e2bb9f1f9f470de28bffb19cf7755bb934679755d8b1fc55535835660c7c33c013f96fac9700583597ac9cb0bdb900bbbc89c6acda8d2",
+          "sha256": "8a1f5da6e08bfbc7b0972fb28405994f940d9fee7e0f2cd308112866a5395eed",
+          "sha1": "c8d12e1df593ad1b4f14e0624c8235250ead1b42",
+          "md5": "c46966e25e09bfd7989e3f31a05d2a0a"
         }
       ]
     },
@@ -89,11 +89,11 @@
         {
           "name": "jellytest-0.0.1-sources.jar",
           "url": "jellytest-0.0.1-sources.jar",
-          "size": 5421,
-          "sha512": "00983a85fbb4e71cf2632143c651ce819746e5d041e096870537fa7484c960100c8f4a9b833a42f3c7b9ca413cbd333415932be74136d44ca15279a768d15ddf",
-          "sha256": "42d5d4d59c7da38e96b34470226a4f082b64d6d4a9a985f4105b0a9b85d86708",
-          "sha1": "cad008ed3dcbf8d0236dd91fa02d01b4d486b8ee",
-          "md5": "32135c35380d37f1fe236c7cece9cd6e"
+          "size": 5420,
+          "sha512": "849b31658c80bf4a8a66f84aaa0fccea3333dd6d34df68adc94c89216c5fc5b3ee9bb19f138e5a2a6b3ff627f1942c87f9d848e23b0301ae3be6ae65497e4e91",
+          "sha256": "6769cc97e478dec5de92e645659e42562f542d23f13ae9a455f48e74c36e4e24",
+          "sha1": "b238e580eb055c05e1d4a801a337eb915eb03610",
+          "md5": "3ffe942fa463d5f166b1a2f78c881423"
         }
       ]
     }
