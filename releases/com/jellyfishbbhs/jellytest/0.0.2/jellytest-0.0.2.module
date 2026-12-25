@@ -1,0 +1,101 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.jellyfishbbhs",
+    "module": "jellytest",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "jellytest-0.0.2.aar",
+          "url": "jellytest-0.0.2.aar",
+          "size": 37191,
+          "sha512": "6209881a25d3c05bddac4355b751afea1838cd37ba1e6ed33ddb03a0f1b836838d38b9c6f485792d198bde65aef20d49a5fd49ab300bfb7dbd135b49f4974f27",
+          "sha256": "4b596fed889077401bc63d81ede174b07f749aecece5d189612c0f1e0c2d40de",
+          "sha1": "dd3c5b97b560ec3e3e5ee8bab26e04428cc3d4a2",
+          "md5": "c0352b4bed4645ea931fc95338d67d34"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.firstinspires.ftc",
+          "module": "RobotCore",
+          "version": {
+            "requires": "12.0.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "dev.frozenmilk.sinister",
+          "module": "Sloth",
+          "version": {
+            "requires": "0.3.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jellytest-0.0.2.aar",
+          "url": "jellytest-0.0.2.aar",
+          "size": 37191,
+          "sha512": "6209881a25d3c05bddac4355b751afea1838cd37ba1e6ed33ddb03a0f1b836838d38b9c6f485792d198bde65aef20d49a5fd49ab300bfb7dbd135b49f4974f27",
+          "sha256": "4b596fed889077401bc63d81ede174b07f749aecece5d189612c0f1e0c2d40de",
+          "sha1": "dd3c5b97b560ec3e3e5ee8bab26e04428cc3d4a2",
+          "md5": "c0352b4bed4645ea931fc95338d67d34"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "jellytest-0.0.2-sources.jar",
+          "url": "jellytest-0.0.2-sources.jar",
+          "size": 9635,
+          "sha512": "358694f4c82511caaa9ad2aef866e786af09c84a4e1a07d3153d762f25350f37265c3ffde3b179e71f05f142f842a02e5edd107a94bda4e9a82f3684e24b8659",
+          "sha256": "b3e468e2d8504c88ba3e4cc8d5cbbda755d7ce20389f01337e18b81af95aa1f0",
+          "sha1": "8aee457a2d38fc70369cc46e9087d81430f7e05d",
+          "md5": "462ad5154abe253d6e590ef27da73666"
+        }
+      ]
+    }
+  ]
+}
